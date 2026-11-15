@@ -1,0 +1,72 @@
+[
+  {
+    "file": "left.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left.jpg",
+    "sha": "f4c26303a2591eec80c08ce134baf7bc329d42fb"
+  },
+  {
+    "file": "left01.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left01.jpg",
+    "sha": "6ade32006e4af484d433fbde43948fa550ed7768"
+  },
+  {
+    "file": "left02.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left02.jpg",
+    "sha": "457820e90aa2ff189ffb62fd7fdcc81d66c7885e"
+  },
+  {
+    "file": "left03.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left03.jpg",
+    "sha": "7f3990f4efb8821eda383b47854d5678ea9c037e"
+  },
+  {
+    "file": "left04.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left04.jpg",
+    "sha": "3144a18f5fca6aa6ac98c66ff1a0dd5e99908495"
+  },
+  {
+    "file": "left05.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left05.jpg",
+    "sha": "7b5713180ac84e107aa5760bd406232b7663224a"
+  },
+  {
+    "file": "left06.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left06.jpg",
+    "sha": "1c6a217cfd37aa6c921e86bc57b9f51446bbafc1"
+  },
+  {
+    "file": "left07.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left07.jpg",
+    "sha": "46acbb9eb6479377dafd15bc80a788f359679d33"
+  },
+  {
+    "file": "left08.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left08.jpg",
+    "sha": "0fe76460367be24df0c2d4c76db72642343263f1"
+  },
+  {
+    "file": "left09.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left09.jpg",
+    "sha": "5d17e957233e0d05a30385578728e90d2718ce0b"
+  },
+  {
+    "file": "left11.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left11.jpg",
+    "sha": "7ca2a147679037f34a0d8fa8110eb011b465b275"
+  },
+  {
+    "file": "left12.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left12.jpg",
+    "sha": "897955d77016654db3635a9ca5c2d6a9492042f2"
+  },
+  {
+    "file": "left13.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left13.jpg",
+    "sha": "e2f060f2f5255f10261c6abfa405dcc325450585"
+  },
+  {
+    "file": "left14.jpg",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left14.jpg",
+    "sha": "1dec7c6828e97553e4a697fb1a7f5bdce943057d"
+  }
+]
