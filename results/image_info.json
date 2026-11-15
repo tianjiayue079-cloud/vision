@@ -1,0 +1,45 @@
+{
+  "shape": [
+    1080,
+    1920,
+    3
+  ],
+  "dtype": "uint8",
+  "height": 1080,
+  "width": 1920,
+  "channels": 3,
+  "pixel_uv": [
+    960,
+    540
+  ],
+  "pixel_bgr": [
+    126,
+    125,
+    129
+  ],
+  "crop_xyxy": [
+    480,
+    270,
+    1440,
+    810
+  ],
+  "red_xyxy": [
+    192,
+    108,
+    576,
+    324
+  ],
+  "gray_shape": [
+    1080,
+    1920
+  ],
+  "zoom_xyxy": [
+    920,
+    500,
+    1000,
+    580
+  ],
+  "seed": 42,
+  "noise_selected": 103680,
+  "noise_fraction": 0.05
+}
