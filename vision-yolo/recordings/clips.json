@@ -1,0 +1,28 @@
+{
+  "width": 360,
+  "height": 640,
+  "fps": 30,
+  "clips": [
+    {
+      "source": "video01",
+      "split": "train",
+      "frames": 146,
+      "original_fps": 30.04,
+      "seconds": 4.867
+    },
+    {
+      "source": "video02",
+      "split": "val",
+      "frames": 165,
+      "original_fps": 30.04,
+      "seconds": 5.5
+    },
+    {
+      "source": "video03",
+      "split": "test",
+      "frames": 180,
+      "original_fps": 30.036,
+      "seconds": 6.0
+    }
+  ]
+}
