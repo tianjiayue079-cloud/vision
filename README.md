@@ -92,3 +92,7 @@ uv pip install -r requirements.txt
 - [OpenCV 摄像头采集](https://docs.opencv.org/4.x/dd/d43/tutorial_py_video_display.html)
 - [NumPy 索引](https://numpy.org/doc/stable/user/basics.indexing.html)
 - [OpenCV 相机标定](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)
+
+## 第三次培训任务
+
+[YOLO11 黄色玩具目标检测](vision-yolo/README.md)包含三段实拍视频、标注数据、模型训练与独立评估、推理视频和 Bash 命令注释。
