@@ -29,7 +29,7 @@ def main():
     parser.add_argument("--source", type=Path, default=held_out)
     parser.add_argument("--output", type=Path, default=RUNS / "predict")
     parser.add_argument("--device", default="cpu")
-    parser.add_argument("--conf", type=float, default=0.25)
+    parser.add_argument("--conf", type=float, default=0.067)
     parser.add_argument("--imgsz", type=int, default=416)
     args = parser.parse_args()
     capture = cv2.VideoCapture(str(args.source))
