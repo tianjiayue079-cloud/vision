@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.cache
+.local/
+Ultralytics/
+runs/**/weights/last.pt
+runs/**/train_batch*.jpg
+runs/**/val_batch*.jpg
+*.log
+.env
+.env.*
+/yolo11n.pt
+.DS_Store
+Thumbs.db
